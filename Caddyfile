@@ -1,0 +1,7 @@
+:80 {
+    root * .
+    file_server
+    header ngrok-skip-browser-warning true
+}
+
+
